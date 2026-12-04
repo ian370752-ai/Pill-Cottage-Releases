@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.10",
-  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.10.apk",
-  "notes": "药品表单的提醒方式与相关输入框样式统一，不再突兀；保留更新反馈修复。"
+  "versionCode": 10,
+  "versionName": "1.11",
+  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.11.apk",
+  "notes": "更新下载改用系统下载管理器，通知栏能看到真实进度；下载完成后自动拉起安装器。"
 }
