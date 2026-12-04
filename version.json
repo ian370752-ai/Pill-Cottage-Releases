@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.12",
-  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.12.apk",
-  "notes": "检查更新提速：点击后立即有提示、5 秒超时、优先走国内镜像源，不再长时间无反馈。"
+  "versionCode": 12,
+  "versionName": "1.13",
+  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.13.apk",
+  "notes": "按月提醒升级为多选：1–31 号可任意勾选组合，旧数据自动迁移；31 号等月末日期自动按当月最后一天提醒。"
 }
