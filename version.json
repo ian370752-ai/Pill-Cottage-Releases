@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.7.apk",
-  "notes": "新增 Excel/JSON 合并导入、服药累计统计与筛选、应用内更新检查。"
+  "versionCode": 7,
+  "versionName": "1.8",
+  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.8.apk",
+  "notes": "新增 16 种药品颜色、颜色随导入导出保留并全局同步；提醒设置精简，默认按时提醒。"
 }
