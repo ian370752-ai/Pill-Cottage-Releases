@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.9",
-  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.9.apk",
-  "notes": "服药记录可编辑；新增按周/按月/按间隔提醒；移除两种颜色；系统通知可直接“已服用”或“稍后提醒”；修复更新确认后无反馈。"
+  "versionCode": 9,
+  "versionName": "1.10",
+  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.10.apk",
+  "notes": "药品表单的提醒方式与相关输入框样式统一，不再突兀；保留更新反馈修复。"
 }
