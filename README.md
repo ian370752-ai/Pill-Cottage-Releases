@@ -19,7 +19,7 @@
 
 ![步骤1：仓库首页](docs/images/step1-repo.png)
 
-点进 `apk` 文件夹，里面就是安装包 `Pill-Cottage-v1.8.apk`：
+点进 `apk` 文件夹，能看到历史版本和最新版，请下载 `Pill-Cottage-v1.8.apk`：
 
 ![步骤2：打开 apk 文件夹](docs/images/step2-apk-folder.png)
 
