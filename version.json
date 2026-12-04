@@ -1,0 +1,6 @@
+{
+  "versionCode": 6,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/ian370752-ai/Pill-Cottage-Releases/raw/main/apk/Pill-Cottage-v1.7.apk",
+  "notes": "新增 Excel/JSON 合并导入、服药累计统计与筛选、应用内更新检查。"
+}
