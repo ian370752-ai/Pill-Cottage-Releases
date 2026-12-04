@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.8",
-  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.8.apk",
-  "notes": "新增 16 种药品颜色、颜色随导入导出保留并全局同步；提醒设置精简，默认按时提醒。"
+  "versionCode": 8,
+  "versionName": "1.9",
+  "apkUrl": "https://raw.githubusercontent.com/ian370752-ai/Pill-Cottage-Releases/main/apk/Pill-Cottage-v1.9.apk",
+  "notes": "服药记录可编辑；新增按周/按月/按间隔提醒；移除两种颜色；系统通知可直接“已服用”或“稍后提醒”。"
 }
