@@ -35,27 +35,17 @@
 
 **1. 下载完成后，点通知里的「打开」。**
 
-![手机步骤1：下载完成通知](docs/images/phone1-download-done.png)
-
 **2. 看到系统安装确认页，点「安装」。**
 
 ![手机步骤2：系统安装确认](docs/images/phone2-install-confirm.png)
 
 **3. 如果出现「禁止安装未知应用」，点「设置」去授权。**（部分手机不会弹这个框，可直接看第 5 步）
 
-![手机步骤3：安装被拦截时点设置](docs/images/phone3-unknown-source.png)
-
 **4. 在设置页打开「允许安装未知应用」开关**（浏览器 / 文件管理，视你从第 3 步用的入口而定），然后返回安装页面。只需设置一次，以后更新不用再设置。
-
-![手机步骤4：允许未知来源安装](docs/images/phone4-allow-setting.png)
 
 **5. 回到安装页，点「安装」，等待几秒。**
 
-![手机步骤5：正在安装](docs/images/phone5-installing.png)
-
 **6. 显示「应用已安装」后，点「打开」即可使用。**
-
-![手机步骤6：安装完成](docs/images/phone6-installed.png)
 
 ### 常见问题
 
