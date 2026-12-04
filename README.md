@@ -2,8 +2,8 @@
 
 用户请从这里获取最新版安装包：
 
-- [下载药丸小屋 v1.12 APK](apk/Pill-Cottage-v1.12.apk)
-- 也可以从 [Releases 页面](https://github.com/ian370752-ai/Pill-Cottage-Releases/releases/tag/v1.12) 下载
+- [下载药丸小屋 v1.13 APK](apk/Pill-Cottage-v1.13.apk)
+- 也可以从 [Releases 页面](https://github.com/ian370752-ai/Pill-Cottage-Releases/releases/tag/v1.13) 下载
 
 `version.json` 供 App 检查更新使用。源码仓库为私有仓库。
 
@@ -19,7 +19,7 @@
 
 ![步骤1：仓库首页](docs/images/step1-repo.png)
 
-点进 `apk` 文件夹，能看到历史版本和最新版，请下载 `Pill-Cottage-v1.12.apk`：
+点进 `apk` 文件夹，能看到历史版本和最新版，请下载 `Pill-Cottage-v1.13.apk`：
 
 ![步骤2：打开 apk 文件夹](docs/images/step2-apk-folder.png)
 
@@ -27,7 +27,7 @@
 
 ![步骤3：APK 文件详情页，点右上角下载按钮](docs/images/step3-apk-file.png)
 
-> 更省事的办法：直接打开 [v1.12 Release 页面](https://github.com/ian370752-ai/Pill-Cottage-Releases/releases/tag/v1.12)，在 **Assets** 里点 `Pill-Cottage-v1.12.apk` 即可下载。
+> 更省事的办法：直接打开 [v1.13 Release 页面](https://github.com/ian370752-ai/Pill-Cottage-Releases/releases/tag/v1.13)，在 **Assets** 里点 `Pill-Cottage-v1.13.apk` 即可下载。
 
 ![步骤4：Release 页面的 APK 附件](docs/images/step4-release.png)
 
@@ -61,5 +61,5 @@
 
 - **手机上打不开 GitHub 网页？** 把上面的 APK 下载链接发到手机（微信文件传输助手、邮件均可），在手机上直接点开链接下载。
 - **提示「解析包错误」？** 说明下载不完整，删除后重新下载，确认文件大小约 **4.4 MB**。
-- **找不到安装包？** 去手机「文件管理 → 下载」目录找 `Pill-Cottage-v1.12.apk`。
+- **找不到安装包？** 去手机「文件管理 → 下载」目录找 `Pill-Cottage-v1.13.apk`。
 - **老用户更新**：直接安装新版本即可覆盖，服药记录不会丢； App 启动后也会自动检查新版本并提示。
